@@ -4,7 +4,7 @@ DEMO: https://vlart.github.io/native-flow/
 
 **The art of native navigation.** An independent creative technology experiment built from semantic HTML, modern CSS, and vanilla JavaScript ES modules. Four real pages, original vector artwork, and zero runtime dependencies. No package manager, bundler, compilation, or build step.
 
-<img width="991" height="771" alt="image" src="https://github.com/user-attachments/assets/fa96fa00-26d7-4736-b753-5234901a3732" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/fa96fa00-26d7-4736-b753-5234901a3732" />
 
 ## The experience
 
