@@ -1,149 +1,173 @@
 <!doctype html>
 <html lang="en" data-page="projects">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies.">
-<meta name="theme-color" content="#F6F4EF">
-<title>Projects — NativeFlow</title>
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/layout.css">
-<link rel="stylesheet" href="../css/pages.css">
-<link rel="stylesheet" href="../css/transitions.css">
-<script type="module" src="../js/app.js">
-</script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="wordmark" href="../" aria-label="NativeFlow home">
-<span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot">®</span>
-</a>
-<nav aria-label="Main navigation">
-<a href="../">Home</a>
-<a href="../projects/" aria-current="page">Projects</a>
-<a href="../gallery/">Gallery</a>
-<a href="../about/">About</a>
-</nav>
-<span class="header-note">THE ART OF<br>NATIVE NAVIGATION</span>
-</header>
-<main id="main" data-page="projects">
-<section class="page-intro projects-intro">
-<p class="eyebrow">SELECTED EXPERIMENTS / FICTIONAL WORK</p>
-<h1 tabindex="-1">GOOD IDEAS<br>DESERVE <span class="serif">better</span>
-<br>TRANSITIONS.</h1>
-<div class="intro-bottom">
-<p>Three studies in movement.<br>One very capable browser.</p>
-<span class="eyebrow">OPEN A PROJECT. FEEL THE SHIFT.</span>
-</div>
-</section>
-<section class="project-list" aria-label="Fictional projects">
-<article class="project-card kinetic">
-<div class="project-visual">
-<img class="artwork " src="../assets/kinetic.svg" alt="Concentric black rings interrupted by Kinetic typography on acid lime" width="800" height="800">
-<button class="open-art" data-open="kinetic" aria-label="Open Kinetic project" hidden>＋</button>
-</div>
-<div class="project-meta">
-<div>
-<p class="eyebrow">Motion & rhythm</p>
-<h2>KINETIC</h2>
-</div>
-<p>A study in repetition. Concentric forms find their rhythm through a shared-element transition.</p>
-<span class="project-index">01</span>
-</div>
-</article>
-<article class="project-card orbit">
-<div class="project-visual">
-<img class="artwork " src="../assets/orbit.svg" alt="A blue sphere and lime satellite suspended in elliptical orbits" width="800" height="800">
-<button class="open-art" data-open="orbit" aria-label="Open Orbit project" hidden>＋</button>
-</div>
-<div class="project-meta">
-<div>
-<p class="eyebrow">Space & movement</p>
-<h2>ORBIT</h2>
-</div>
-<p>An exploration of gravity, negative space, and the things that move between.</p>
-<span class="project-index">02</span>
-</div>
-</article>
-<article class="project-card form">
-<div class="project-visual">
-<img class="artwork " src="../assets/form.svg" alt="A black and ivory square bisected diagonally around a coral circle" width="800" height="800">
-<button class="open-art" data-open="form" aria-label="Open Form project" hidden>＋</button>
-</div>
-<div class="project-meta">
-<div>
-<p class="eyebrow">Shape & structure</p>
-<h2>FORM</h2>
-</div>
-<p>Simple geometry. Unexpected relationships. A different kind of balance.</p>
-<span class="project-index">03</span>
-</div>
-</article>
-</section>
-<section class="route-cta">
-<p class="eyebrow">KEEP YOUR CURIOSITY MOVING.</p>
-<a href="../gallery/">Enter the gallery <span aria-hidden="true">↗</span>
-</a>
-</section>
-</main>
-<footer class="site-footer">
-<a class="wordmark" href="../">nativeflow®</a>
-<p>Made of browser. Made to move.</p>
-<a href="../about/">HTML + CSS + JS</a>
-</footer>
-<details class="diagnostics" hidden>
-<summary>Under the hood <span aria-hidden="true">＋</span>
-</summary>
-<dl>
-<div>
-<dt>Current route</dt>
-<dd data-diag="route">
-</dd>
-</div>
-<div>
-<dt>Navigation type</dt>
-<dd data-diag="type">
-</dd>
-</div>
-<div>
-<dt>Navigation API</dt>
-<dd data-diag="navigation">
-</dd>
-</div>
-<div>
-<dt>View Transitions</dt>
-<dd data-diag="transitions">
-</dd>
-</div>
-<div>
-<dt>Reduced motion</dt>
-<dd data-diag="motion">
-</dd>
-</div>
-<div>
-<dt>Transition style</dt>
-<dd data-diag="style">
-</dd>
-</div>
-</dl>
-</details>
-<div class="sr-only" role="status" aria-live="polite" id="route-status">
-</div>
-<dialog class="art-dialog" aria-labelledby="detail-title">
-<button class="close-dialog" aria-label="Close artwork">Close <span aria-hidden="true">×</span>
-</button>
-<div class="detail-visual">
-</div>
-<div class="detail-copy">
-<p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
-<h2 id="detail-title">
-</h2>
-<p id="detail-description">
-</p>
-<p class="detail-footnote">The same artwork. A new perspective.<br>Connected by the View Transitions API when available.</p>
-</div>
-</dialog>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies."
+    />
+    <meta name="theme-color" content="#F6F4EF" />
+    <title>Projects — NativeFlow</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <script type="module" src="../js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="NativeFlow home">
+        <span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot"
+          >®</span
+        >
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../projects/" aria-current="page">Projects</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="../about/">About</a>
+      </nav>
+      <span class="header-note">THE ART OF<br />NATIVE NAVIGATION</span>
+    </header>
+    <main id="main" data-page="projects">
+      <section class="page-intro projects-intro">
+        <p class="eyebrow">SELECTED EXPERIMENTS / FICTIONAL WORK</p>
+        <h1 tabindex="-1">
+          GOOD IDEAS<br />DESERVE <span class="serif">better</span> <br />TRANSITIONS.
+        </h1>
+        <div class="intro-bottom">
+          <p>Three studies in movement.<br />One very capable browser.</p>
+          <span class="eyebrow">OPEN A PROJECT. FEEL THE SHIFT.</span>
+        </div>
+      </section>
+      <section class="project-list" aria-label="Fictional projects">
+        <article class="project-card kinetic">
+          <div class="project-visual">
+            <img
+              class="artwork"
+              src="../assets/kinetic.svg"
+              alt="Concentric black rings interrupted by Kinetic typography on acid lime"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="kinetic" aria-label="Open Kinetic project" hidden>
+              ＋
+            </button>
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="eyebrow">Motion & rhythm</p>
+              <h2>KINETIC</h2>
+            </div>
+            <p>
+              A study in repetition. Concentric forms find their rhythm through a shared-element
+              transition.
+            </p>
+            <span class="project-index">01</span>
+          </div>
+        </article>
+        <article class="project-card orbit">
+          <div class="project-visual">
+            <img
+              class="artwork"
+              src="../assets/orbit.svg"
+              alt="A blue sphere and lime satellite suspended in elliptical orbits"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="orbit" aria-label="Open Orbit project" hidden>
+              ＋
+            </button>
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="eyebrow">Space & movement</p>
+              <h2>ORBIT</h2>
+            </div>
+            <p>An exploration of gravity, negative space, and the things that move between.</p>
+            <span class="project-index">02</span>
+          </div>
+        </article>
+        <article class="project-card form">
+          <div class="project-visual">
+            <img
+              class="artwork"
+              src="../assets/form.svg"
+              alt="A black and ivory square bisected diagonally around a coral circle"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="form" aria-label="Open Form project" hidden>
+              ＋
+            </button>
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="eyebrow">Shape & structure</p>
+              <h2>FORM</h2>
+            </div>
+            <p>Simple geometry. Unexpected relationships. A different kind of balance.</p>
+            <span class="project-index">03</span>
+          </div>
+        </article>
+      </section>
+      <section class="route-cta">
+        <p class="eyebrow">KEEP YOUR CURIOSITY MOVING.</p>
+        <a href="../gallery/">Enter the gallery <span aria-hidden="true">↗</span> </a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="../">nativeflow®</a>
+      <p>Made of browser. Made to move.</p>
+      <a href="../about/">HTML + CSS + JS</a>
+    </footer>
+    <details class="diagnostics" hidden>
+      <summary>Under the hood <span aria-hidden="true">＋</span></summary>
+      <dl>
+        <div>
+          <dt>Current route</dt>
+          <dd data-diag="route"></dd>
+        </div>
+        <div>
+          <dt>Navigation type</dt>
+          <dd data-diag="type"></dd>
+        </div>
+        <div>
+          <dt>Navigation API</dt>
+          <dd data-diag="navigation"></dd>
+        </div>
+        <div>
+          <dt>View Transitions</dt>
+          <dd data-diag="transitions"></dd>
+        </div>
+        <div>
+          <dt>Reduced motion</dt>
+          <dd data-diag="motion"></dd>
+        </div>
+        <div>
+          <dt>Transition style</dt>
+          <dd data-diag="style"></dd>
+        </div>
+      </dl>
+    </details>
+    <div class="sr-only" role="status" aria-live="polite" id="route-status"></div>
+    <dialog class="art-dialog" aria-labelledby="detail-title">
+      <button class="close-dialog" aria-label="Close artwork">
+        Close <span aria-hidden="true">×</span>
+      </button>
+      <div class="detail-visual"></div>
+      <div class="detail-copy">
+        <p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description"></p>
+        <p class="detail-footnote">
+          The same artwork. A new perspective.<br />Connected by the View Transitions API when
+          available.
+        </p>
+      </div>
+    </dialog>
+  </body>
 </html>

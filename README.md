@@ -1,5 +1,7 @@
 # NativeFlow
 
+DEMO: https://vlart.github.io/native-flow/
+
 **The art of native navigation.** An independent creative technology experiment built from semantic HTML, modern CSS, and vanilla JavaScript ES modules. Four real pages, original vector artwork, and zero runtime dependencies. No package manager, bundler, compilation, or build step.
 
 ## Screenshots
@@ -7,16 +9,6 @@
 ![NativeFlow desktop home](assets/screenshots/nativeflow-home-desktop.jpg)
 
 [Navigation concept](assets/screenshots/nativeflow-code-desktop.jpg) · [Mobile home](assets/screenshots/nativeflow-home-mobile.jpg) · [Mobile projects](assets/screenshots/nativeflow-projects-mobile.jpg)
-
-## Run locally
-
-From this directory:
-
-```sh
-python3 -m http.server 8000
-```
-
-Open http://localhost:8000. Serve over HTTP; ES modules and fetch do not work reliably from file URLs.
 
 ## The experience
 
@@ -71,18 +63,6 @@ The deployment base is configured automatically from the location of `js/navigat
 Navigation and View Transitions support are detected independently at runtime. Without Navigation API, anchors perform full document loads. Without View Transitions, intercepted navigation and the lab update instantly. Without JavaScript, all main content, artwork, and four route links remain available; enhancement-only controls and diagnostics remain hidden. Check current compatibility tables in the documentation below rather than assuming every browser supports interception.
 
 Semantic landmarks, a skip link, visible keyboard focus, native buttons and dialog focus trapping, Escape dismissal, destination title/focus updates, route announcements, and `prefers-reduced-motion` support are included. The interface is responsive and uses original lightweight SVGs. No Lighthouse scores are claimed without measurement.
-
-## Publish on GitHub Pages
-
-1. Create a GitHub repository (for example `nativeflow`).
-2. Commit these files and push them to the `main` branch. Keep `index.html` at the repository root.
-3. Open the repository's **Settings → Pages**.
-4. Select **Deploy from a branch**.
-5. Choose **main** and **/ (root)**.
-6. Save the settings.
-7. Open the published URL shown in Pages, such as `https://USERNAME.github.io/nativeflow/`.
-
-The About page links to the configured repository: https://github.com/vlart/native-flow. Publishing is intentionally left to the repository owner.
 
 ## Documentation
 

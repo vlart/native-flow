@@ -1,62 +1,86 @@
 <!doctype html>
 <html lang="en" data-page="about">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies.">
-<meta name="theme-color" content="#F6F4EF">
-<title>About — NativeFlow</title>
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/layout.css">
-<link rel="stylesheet" href="../css/pages.css">
-<link rel="stylesheet" href="../css/transitions.css">
-<script type="module" src="../js/app.js">
-</script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="wordmark" href="../" aria-label="NativeFlow home">
-<span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot">®</span>
-</a>
-<nav aria-label="Main navigation">
-<a href="../">Home</a>
-<a href="../projects/">Projects</a>
-<a href="../gallery/">Gallery</a>
-<a href="../about/" aria-current="page">About</a>
-</nav>
-<span class="header-note">THE ART OF<br>NATIVE NAVIGATION</span>
-</header>
-<main id="main" data-page="about">
-<section class="page-intro about-intro">
-<p class="eyebrow">AN EXPERIMENT IN DOING MORE WITH LESS</p>
-<h1 tabindex="-1">LESS<br>FRAMEWORK.<br>
-<span class="serif">More platform.</span>
-</h1>
-<div class="about-disc" aria-hidden="true">N<span>F</span>
-</div>
-</section>
-<section class="about-story">
-<p class="eyebrow">WHY NATIVEFLOW EXISTS</p>
-<div>
-<h2>What if we let<br>the browser lead?</h2>
-<p>Browsers have changed a lot. Navigation, transitions, history, and animation are increasingly becoming native capabilities.</p>
-<p>NativeFlow is a small experiment exploring how far we can go using the platform itself. No router to install. No animation library to load. Just HTML, CSS, JavaScript, and a willingness to play.</p>
-<p>These are real pages with real addresses. Every route works on its own. The seamless part is an enhancement, layered over a website that already works.</p>
-</div>
-</section>
-<section class="code-story" id="native-navigation" aria-labelledby="code-story-title">
-<div class="code-story-intro">
-<p class="eyebrow">THE IDEA, IN CODE</p>
-<h2 id="code-story-title">THE BROWSER<br>IS BECOMING<br><span class="serif">THE FRAMEWORK.</span></h2>
-<p>A link becomes a journey. The browser owns the URL and history. We decide what to load and how the next page appears.</p>
-<a class="text-link" href="../js/navigation.js">Read the navigation source</a>
-</div>
-<div class="code-story-example">
-<div class="code-window">
-<div class="code-window-header"><span>navigation.js</span><span>SIMPLIFIED CONCEPT</span></div>
-<pre tabindex="0" aria-label="Simplified JavaScript navigation concept"><code><span class="syntax-api">navigation</span>.addEventListener(<span class="syntax-string">&quot;navigate&quot;</span>, event =&gt; {
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies."
+    />
+    <meta name="theme-color" content="#F6F4EF" />
+    <title>About — NativeFlow</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <script type="module" src="../js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="NativeFlow home">
+        <span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot"
+          >®</span
+        >
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../projects/">Projects</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="../about/" aria-current="page">About</a>
+      </nav>
+      <span class="header-note">THE ART OF<br />NATIVE NAVIGATION</span>
+    </header>
+    <main id="main" data-page="about">
+      <section class="page-intro about-intro">
+        <p class="eyebrow">AN EXPERIMENT IN DOING MORE WITH LESS</p>
+        <h1 tabindex="-1">
+          LESS<br />FRAMEWORK.<br />
+          <span class="serif">More platform.</span>
+        </h1>
+        <div class="about-disc" aria-hidden="true">N<span>F</span></div>
+      </section>
+      <section class="about-story">
+        <p class="eyebrow">WHY NATIVEFLOW EXISTS</p>
+        <div>
+          <h2>What if we let<br />the browser lead?</h2>
+          <p>
+            Browsers have changed a lot. Navigation, transitions, history, and animation are
+            increasingly becoming native capabilities.
+          </p>
+          <p>
+            NativeFlow is a small experiment exploring how far we can go using the platform itself.
+            No router to install. No animation library to load. Just HTML, CSS, JavaScript, and a
+            willingness to play.
+          </p>
+          <p>
+            These are real pages with real addresses. Every route works on its own. The seamless
+            part is an enhancement, layered over a website that already works.
+          </p>
+        </div>
+      </section>
+      <section class="code-story" id="native-navigation" aria-labelledby="code-story-title">
+        <div class="code-story-intro">
+          <p class="eyebrow">THE IDEA, IN CODE</p>
+          <h2 id="code-story-title">
+            THE BROWSER<br />IS BECOMING<br /><span class="serif">THE FRAMEWORK.</span>
+          </h2>
+          <p>
+            A link becomes a journey. The browser owns the URL and history. We decide what to load
+            and how the next page appears.
+          </p>
+          <a class="text-link" href="../js/navigation.js">Read the navigation source</a>
+        </div>
+        <div class="code-story-example">
+          <div class="code-window">
+            <div class="code-window-header">
+              <span>navigation.js</span><span>SIMPLIFIED CONCEPT</span>
+            </div>
+            <pre
+              tabindex="0"
+              aria-label="Simplified JavaScript navigation concept"
+            ><code><span class="syntax-api">navigation</span>.addEventListener(<span class="syntax-string">&quot;navigate&quot;</span>, event =&gt; {
   <span class="syntax-keyword">if</span> (!event.<span class="syntax-api">canIntercept</span>) <span class="syntax-keyword">return</span>;
   <span class="syntax-keyword">if</span> (!isInternalPage(event)) <span class="syntax-keyword">return</span>;
 
@@ -72,109 +96,141 @@
     }
   });
 });</code></pre>
-</div>
-<p class="code-caveat">Conceptual helpers: <code>isInternalPage</code>, <code>fetchPage</code>, and <code>renderPage</code>. The working source also handles unsupported APIs, reduced motion, failed requests, focus, and browser-provided transitions.</p>
-</div>
-<dl class="code-story-notes">
-<div><dt><code>event.intercept()</code></dt><dd>Keep the browser navigation. Load the destination into the current document while the browser manages the history entry.</dd></div>
-<div><dt><code>event.signal</code></dt><dd>Pass navigation cancellation to fetch. Moving on cancels an obsolete request; stale responses never get to replace the next page.</dd></div>
-<div><dt><code>startViewTransition()</code></dt><dd>Change the DOM inside the callback. The browser captures the old and new states; CSS gives the transition its character.</dd></div>
-</dl>
-<p class="code-story-fallback">Every route is still a complete HTML page. Without JavaScript, ordinary links keep the journey working.</p>
-</section>
-<section class="platform-list">
-<p class="eyebrow">THE TOOLS WERE HERE ALL ALONG</p>
-<dl>
-<div>
-<dt>Navigation API</dt>
-<dd>One event. Real navigation. The browser handles the history while we shape the journey.</dd>
-</div>
-<div>
-<dt>View Transitions</dt>
-<dd>The old and the new, beautifully connected. Native snapshots bring every change into focus.</dd>
-</div>
-<div>
-<dt>Browser history</dt>
-<dd>Back means back. Without Navigation API support, ordinary document navigation carries on.</dd>
-</div>
-<div>
-<dt>Vanilla JavaScript</dt>
-<dd>Small, readable ES modules. Nothing to compile. Nothing to install.</dd>
-</div>
-<div>
-<dt>Native CSS</dt>
-<dd>Fluid type, expressive layouts, and motion that respects your preferences.</dd>
-</div>
-</dl>
-</section>
-<section class="about-finale">
-<p class="eyebrow">THE NEXT CHAPTER IS ALREADY HERE.</p>
-<h2>THE BROWSER<br>IS THE<br>
-<span class="serif">PLATFORM.</span>
-</h2>
-<div class="resource-links">
-<a href="https://github.com/vlart/native-flow">Source on GitHub</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/Navigation_API">Navigation API docs</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API">View Transitions docs</a>
-</div>
-</section>
-</main>
-<footer class="site-footer">
-<a class="wordmark" href="../">nativeflow®</a>
-<p>Made of browser. Made to move.</p>
-<a href="../about/">HTML + CSS + JS</a>
-</footer>
-<details class="diagnostics" hidden>
-<summary>Under the hood <span aria-hidden="true">＋</span>
-</summary>
-<dl>
-<div>
-<dt>Current route</dt>
-<dd data-diag="route">
-</dd>
-</div>
-<div>
-<dt>Navigation type</dt>
-<dd data-diag="type">
-</dd>
-</div>
-<div>
-<dt>Navigation API</dt>
-<dd data-diag="navigation">
-</dd>
-</div>
-<div>
-<dt>View Transitions</dt>
-<dd data-diag="transitions">
-</dd>
-</div>
-<div>
-<dt>Reduced motion</dt>
-<dd data-diag="motion">
-</dd>
-</div>
-<div>
-<dt>Transition style</dt>
-<dd data-diag="style">
-</dd>
-</div>
-</dl>
-</details>
-<div class="sr-only" role="status" aria-live="polite" id="route-status">
-</div>
-<dialog class="art-dialog" aria-labelledby="detail-title">
-<button class="close-dialog" aria-label="Close artwork">Close <span aria-hidden="true">×</span>
-</button>
-<div class="detail-visual">
-</div>
-<div class="detail-copy">
-<p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
-<h2 id="detail-title">
-</h2>
-<p id="detail-description">
-</p>
-<p class="detail-footnote">The same artwork. A new perspective.<br>Connected by the View Transitions API when available.</p>
-</div>
-</dialog>
-</body>
+          </div>
+          <p class="code-caveat">
+            Conceptual helpers: <code>isInternalPage</code>, <code>fetchPage</code>, and
+            <code>renderPage</code>. The working source also handles unsupported APIs, reduced
+            motion, failed requests, focus, and browser-provided transitions.
+          </p>
+        </div>
+        <dl class="code-story-notes">
+          <div>
+            <dt><code>event.intercept()</code></dt>
+            <dd>
+              Keep the browser navigation. Load the destination into the current document while the
+              browser manages the history entry.
+            </dd>
+          </div>
+          <div>
+            <dt><code>event.signal</code></dt>
+            <dd>
+              Pass navigation cancellation to fetch. Moving on cancels an obsolete request; stale
+              responses never get to replace the next page.
+            </dd>
+          </div>
+          <div>
+            <dt><code>startViewTransition()</code></dt>
+            <dd>
+              Change the DOM inside the callback. The browser captures the old and new states; CSS
+              gives the transition its character.
+            </dd>
+          </div>
+        </dl>
+        <p class="code-story-fallback">
+          Every route is still a complete HTML page. Without JavaScript, ordinary links keep the
+          journey working.
+        </p>
+      </section>
+      <section class="platform-list">
+        <p class="eyebrow">THE TOOLS WERE HERE ALL ALONG</p>
+        <dl>
+          <div>
+            <dt>Navigation API</dt>
+            <dd>
+              One event. Real navigation. The browser handles the history while we shape the
+              journey.
+            </dd>
+          </div>
+          <div>
+            <dt>View Transitions</dt>
+            <dd>
+              The old and the new, beautifully connected. Native snapshots bring every change into
+              focus.
+            </dd>
+          </div>
+          <div>
+            <dt>Browser history</dt>
+            <dd>
+              Back means back. Without Navigation API support, ordinary document navigation carries
+              on.
+            </dd>
+          </div>
+          <div>
+            <dt>Vanilla JavaScript</dt>
+            <dd>Small, readable ES modules. Nothing to compile. Nothing to install.</dd>
+          </div>
+          <div>
+            <dt>Native CSS</dt>
+            <dd>Fluid type, expressive layouts, and motion that respects your preferences.</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="about-finale">
+        <p class="eyebrow">THE NEXT CHAPTER IS ALREADY HERE.</p>
+        <h2>
+          THE BROWSER<br />IS THE<br />
+          <span class="serif">PLATFORM.</span>
+        </h2>
+        <div class="resource-links">
+          <a href="https://github.com/vlart/native-flow">Source on GitHub</a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/API/Navigation_API"
+            >Navigation API docs</a
+          >
+          <a href="https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
+            >View Transitions docs</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="../">nativeflow®</a>
+      <p>Made of browser. Made to move.</p>
+      <a href="../about/">HTML + CSS + JS</a>
+    </footer>
+    <details class="diagnostics" hidden>
+      <summary>Under the hood <span aria-hidden="true">＋</span></summary>
+      <dl>
+        <div>
+          <dt>Current route</dt>
+          <dd data-diag="route"></dd>
+        </div>
+        <div>
+          <dt>Navigation type</dt>
+          <dd data-diag="type"></dd>
+        </div>
+        <div>
+          <dt>Navigation API</dt>
+          <dd data-diag="navigation"></dd>
+        </div>
+        <div>
+          <dt>View Transitions</dt>
+          <dd data-diag="transitions"></dd>
+        </div>
+        <div>
+          <dt>Reduced motion</dt>
+          <dd data-diag="motion"></dd>
+        </div>
+        <div>
+          <dt>Transition style</dt>
+          <dd data-diag="style"></dd>
+        </div>
+      </dl>
+    </details>
+    <div class="sr-only" role="status" aria-live="polite" id="route-status"></div>
+    <dialog class="art-dialog" aria-labelledby="detail-title">
+      <button class="close-dialog" aria-label="Close artwork">
+        Close <span aria-hidden="true">×</span>
+      </button>
+      <div class="detail-visual"></div>
+      <div class="detail-copy">
+        <p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description"></p>
+        <p class="detail-footnote">
+          The same artwork. A new perspective.<br />Connected by the View Transitions API when
+          available.
+        </p>
+      </div>
+    </dialog>
+  </body>
 </html>

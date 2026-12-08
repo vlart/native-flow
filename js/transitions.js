@@ -2,7 +2,10 @@ export const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let active;
 // Each update owns one transition. A new update skips the previous animation,
 // then waits for its DOM callback before capturing another snapshot.
-export async function transition(update, {style = 'fade', scope = 'page', skip = false, signal} = {}) {
+export async function transition(
+  update,
+  { style = 'fade', scope = 'page', skip = false, signal } = {},
+) {
   if (active) {
     active.skipTransition();
     await active.updateCallbackDone.catch(() => {});
@@ -21,7 +24,7 @@ export async function transition(update, {style = 'fade', scope = 'page', skip =
   active = current;
   // Aborting a navigation also cancels its visual animation.
   const abort = () => current.skipTransition();
-  signal?.addEventListener('abort', abort, {once: true});
+  signal?.addEventListener('abort', abort, { once: true });
   try {
     await current.updateCallbackDone;
     await current.finished.catch(() => {});

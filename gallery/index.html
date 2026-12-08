@@ -1,184 +1,236 @@
 <!doctype html>
 <html lang="en" data-page="gallery">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies.">
-<meta name="theme-color" content="#F6F4EF">
-<title>Gallery — NativeFlow</title>
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/layout.css">
-<link rel="stylesheet" href="../css/pages.css">
-<link rel="stylesheet" href="../css/transitions.css">
-<script type="module" src="../js/app.js">
-</script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="wordmark" href="../" aria-label="NativeFlow home">
-<span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot">®</span>
-</a>
-<nav aria-label="Main navigation">
-<a href="../">Home</a>
-<a href="../projects/">Projects</a>
-<a href="../gallery/" aria-current="page">Gallery</a>
-<a href="../about/">About</a>
-</nav>
-<span class="header-note">THE ART OF<br>NATIVE NAVIGATION</span>
-</header>
-<main id="main" data-page="gallery">
-<section class="page-intro gallery-intro">
-<p class="eyebrow">AN OPEN SPACE FOR VISUAL PLAY</p>
-<h1 tabindex="-1">MOTION<br>IS A <span class="serif">language.</span>
-</h1>
-<div class="intro-bottom">
-<p>No stock images. Just shapes,<br>color, and a little curiosity.</p>
-<span class="gallery-symbol" aria-hidden="true">✳</span>
-</div>
-</section>
-<section class="gallery-grid" aria-label="Visual experiments">
-<figure class="gallery-item gallery-1">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/frequency.svg" alt="Lime curved lines forming a vibrating wave on charcoal" width="800" height="800">
-<button class="open-art" data-open="frequency" aria-label="Enlarge Frequency" hidden>＋</button>
-</div>
-<figcaption>
-<span>Frequency</span>
-<span class="eyebrow">LINE STUDY</span>
-</figcaption>
-</figure>
-<figure class="gallery-item gallery-2">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/orbit.svg" alt="A blue sphere and lime satellite suspended in elliptical orbits" width="800" height="800">
-<button class="open-art" data-open="orbit" aria-label="Enlarge Out of orbit" hidden>＋</button>
-</div>
-<figcaption>
-<span>Out of orbit</span>
-<span class="eyebrow">SPATIAL STUDY</span>
-</figcaption>
-</figure>
-<figure class="gallery-item gallery-3">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/afterimage.svg" alt="Alternating blue and coral nested rounded squares" width="800" height="800">
-<button class="open-art" data-open="afterimage" aria-label="Enlarge Afterimage" hidden>＋</button>
-</div>
-<figcaption>
-<span>Afterimage</span>
-<span class="eyebrow">COLOR STUDY</span>
-</figcaption>
-</figure>
-<figure class="gallery-item gallery-4">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/play.svg" alt="Blue square, circle and triangle arranged on acid lime" width="800" height="800">
-<button class="open-art" data-open="play" aria-label="Enlarge Serious play" hidden>＋</button>
-</div>
-<figcaption>
-<span>Serious play</span>
-<span class="eyebrow">SHAPE STUDY</span>
-</figcaption>
-</figure>
-<figure class="gallery-item gallery-5">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/form.svg" alt="A black and ivory square bisected diagonally around a coral circle" width="800" height="800">
-<button class="open-art" data-open="form" aria-label="Enlarge A different angle" hidden>＋</button>
-</div>
-<figcaption>
-<span>A different angle</span>
-<span class="eyebrow">FORM STUDY</span>
-</figcaption>
-</figure>
-<figure class="gallery-item gallery-6">
-<div class="gallery-visual">
-<img class="artwork " src="../assets/kinetic.svg" alt="Concentric black rings interrupted by Kinetic typography on acid lime" width="800" height="800">
-<button class="open-art" data-open="kinetic" aria-label="Enlarge Round in circles" hidden>＋</button>
-</div>
-<figcaption>
-<span>Round in circles</span>
-<span class="eyebrow">MOTION STUDY</span>
-</figcaption>
-</figure>
-</section>
-<section class="transition-lab" aria-labelledby="lab-title">
-<div>
-<p class="eyebrow">YOUR TURN TO MAKE A MOVE</p>
-<h2 id="lab-title">PICK A<br>
-<span class="serif">TRANSITION.</span>
-</h2>
-<p>A real DOM update. A browser-made transition.<br>Choose a direction and watch the platform work.</p>
-<div class="lab-controls" hidden>
-<button data-style="slide" aria-pressed="true">Slide</button>
-<button data-style="wipe" aria-pressed="false">Wipe</button>
-<button data-style="scale" aria-pressed="false">Scale</button>
-<button data-style="fade" aria-pressed="false">Fade</button>
-</div>
-<p class="lab-note" aria-live="polite">Enable JavaScript to try the transition lab.</p>
-</div>
-<div class="lab-canvas" data-phase="0">
-<span class="lab-shape" aria-hidden="true">
-</span>
-<strong class="lab-word">HELLO.</strong>
-<span class="eyebrow lab-caption">A LITTLE CHANGE GOES A LONG WAY.</span>
-</div>
-</section>
-</main>
-<footer class="site-footer">
-<a class="wordmark" href="../">nativeflow®</a>
-<p>Made of browser. Made to move.</p>
-<a href="../about/">HTML + CSS + JS</a>
-</footer>
-<details class="diagnostics" hidden>
-<summary>Under the hood <span aria-hidden="true">＋</span>
-</summary>
-<dl>
-<div>
-<dt>Current route</dt>
-<dd data-diag="route">
-</dd>
-</div>
-<div>
-<dt>Navigation type</dt>
-<dd data-diag="type">
-</dd>
-</div>
-<div>
-<dt>Navigation API</dt>
-<dd data-diag="navigation">
-</dd>
-</div>
-<div>
-<dt>View Transitions</dt>
-<dd data-diag="transitions">
-</dd>
-</div>
-<div>
-<dt>Reduced motion</dt>
-<dd data-diag="motion">
-</dd>
-</div>
-<div>
-<dt>Transition style</dt>
-<dd data-diag="style">
-</dd>
-</div>
-</dl>
-</details>
-<div class="sr-only" role="status" aria-live="polite" id="route-status">
-</div>
-<dialog class="art-dialog" aria-labelledby="detail-title">
-<button class="close-dialog" aria-label="Close artwork">Close <span aria-hidden="true">×</span>
-</button>
-<div class="detail-visual">
-</div>
-<div class="detail-copy">
-<p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
-<h2 id="detail-title">
-</h2>
-<p id="detail-description">
-</p>
-<p class="detail-footnote">The same artwork. A new perspective.<br>Connected by the View Transitions API when available.</p>
-</div>
-</dialog>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An independent creative experiment in browser-native navigation. Four real pages. Zero dependencies."
+    />
+    <meta name="theme-color" content="#F6F4EF" />
+    <title>Gallery — NativeFlow</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/transitions.css" />
+    <script type="module" src="../js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="NativeFlow home">
+        <span class="brand-icon" aria-hidden="true">✳</span> nativeflow<span class="brand-dot"
+          >®</span
+        >
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../projects/">Projects</a>
+        <a href="../gallery/" aria-current="page">Gallery</a>
+        <a href="../about/">About</a>
+      </nav>
+      <span class="header-note">THE ART OF<br />NATIVE NAVIGATION</span>
+    </header>
+    <main id="main" data-page="gallery">
+      <section class="page-intro gallery-intro">
+        <p class="eyebrow">AN OPEN SPACE FOR VISUAL PLAY</p>
+        <h1 tabindex="-1">MOTION<br />IS A <span class="serif">language.</span></h1>
+        <div class="intro-bottom">
+          <p>No stock images. Just shapes,<br />color, and a little curiosity.</p>
+          <span class="gallery-symbol" aria-hidden="true">✳</span>
+        </div>
+      </section>
+      <section class="gallery-grid" aria-label="Visual experiments">
+        <figure class="gallery-item gallery-1">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/frequency.svg"
+              alt="Lime curved lines forming a vibrating wave on charcoal"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="frequency" aria-label="Enlarge Frequency" hidden>
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>Frequency</span>
+            <span class="eyebrow">LINE STUDY</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item gallery-2">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/orbit.svg"
+              alt="A blue sphere and lime satellite suspended in elliptical orbits"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="orbit" aria-label="Enlarge Out of orbit" hidden>
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>Out of orbit</span>
+            <span class="eyebrow">SPATIAL STUDY</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item gallery-3">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/afterimage.svg"
+              alt="Alternating blue and coral nested rounded squares"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="afterimage" aria-label="Enlarge Afterimage" hidden>
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>Afterimage</span>
+            <span class="eyebrow">COLOR STUDY</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item gallery-4">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/play.svg"
+              alt="Blue square, circle and triangle arranged on acid lime"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="play" aria-label="Enlarge Serious play" hidden>
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>Serious play</span>
+            <span class="eyebrow">SHAPE STUDY</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item gallery-5">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/form.svg"
+              alt="A black and ivory square bisected diagonally around a coral circle"
+              width="800"
+              height="800"
+            />
+            <button class="open-art" data-open="form" aria-label="Enlarge A different angle" hidden>
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>A different angle</span>
+            <span class="eyebrow">FORM STUDY</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item gallery-6">
+          <div class="gallery-visual">
+            <img
+              class="artwork"
+              src="../assets/kinetic.svg"
+              alt="Concentric black rings interrupted by Kinetic typography on acid lime"
+              width="800"
+              height="800"
+            />
+            <button
+              class="open-art"
+              data-open="kinetic"
+              aria-label="Enlarge Round in circles"
+              hidden
+            >
+              ＋
+            </button>
+          </div>
+          <figcaption>
+            <span>Round in circles</span>
+            <span class="eyebrow">MOTION STUDY</span>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="transition-lab" aria-labelledby="lab-title">
+        <div>
+          <p class="eyebrow">YOUR TURN TO MAKE A MOVE</p>
+          <h2 id="lab-title">
+            PICK A<br />
+            <span class="serif">TRANSITION.</span>
+          </h2>
+          <p>
+            A real DOM update. A browser-made transition.<br />Choose a direction and watch the
+            platform work.
+          </p>
+          <div class="lab-controls" hidden>
+            <button data-style="slide" aria-pressed="true">Slide</button>
+            <button data-style="wipe" aria-pressed="false">Wipe</button>
+            <button data-style="scale" aria-pressed="false">Scale</button>
+            <button data-style="fade" aria-pressed="false">Fade</button>
+          </div>
+          <p class="lab-note" aria-live="polite">Enable JavaScript to try the transition lab.</p>
+        </div>
+        <div class="lab-canvas" data-phase="0">
+          <span class="lab-shape" aria-hidden="true"> </span>
+          <strong class="lab-word">HELLO.</strong>
+          <span class="eyebrow lab-caption">A LITTLE CHANGE GOES A LONG WAY.</span>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="../">nativeflow®</a>
+      <p>Made of browser. Made to move.</p>
+      <a href="../about/">HTML + CSS + JS</a>
+    </footer>
+    <details class="diagnostics" hidden>
+      <summary>Under the hood <span aria-hidden="true">＋</span></summary>
+      <dl>
+        <div>
+          <dt>Current route</dt>
+          <dd data-diag="route"></dd>
+        </div>
+        <div>
+          <dt>Navigation type</dt>
+          <dd data-diag="type"></dd>
+        </div>
+        <div>
+          <dt>Navigation API</dt>
+          <dd data-diag="navigation"></dd>
+        </div>
+        <div>
+          <dt>View Transitions</dt>
+          <dd data-diag="transitions"></dd>
+        </div>
+        <div>
+          <dt>Reduced motion</dt>
+          <dd data-diag="motion"></dd>
+        </div>
+        <div>
+          <dt>Transition style</dt>
+          <dd data-diag="style"></dd>
+        </div>
+      </dl>
+    </details>
+    <div class="sr-only" role="status" aria-live="polite" id="route-status"></div>
+    <dialog class="art-dialog" aria-labelledby="detail-title">
+      <button class="close-dialog" aria-label="Close artwork">
+        Close <span aria-hidden="true">×</span>
+      </button>
+      <div class="detail-visual"></div>
+      <div class="detail-copy">
+        <p class="eyebrow">A NATIVE SHARED-ELEMENT STUDY</p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description"></p>
+        <p class="detail-footnote">
+          The same artwork. A new perspective.<br />Connected by the View Transitions API when
+          available.
+        </p>
+      </div>
+    </dialog>
+  </body>
 </html>
